@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Intent 实验</string>
+    <string name="title_photo_picker">图片选择</string>
+    <string name="title_intent_toolbox">Intent 工具箱</string>
+    <string name="back">返回</string>
+    <string name="select_image">选择图片</string>
+    <string name="select_image_again">重新选择</string>
+</resources>
